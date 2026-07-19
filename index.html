@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youth Nest | Stack Wealth, Live Free</title>
+    <style>
+        /* Global Styles & Branding Colors */
+        :root {
+            --primary: #1e3a8a; /* Deep Trust Blue */
+            --secondary: #10b981; /* Growth Green */
+            --dark: #1f2937; /* Dark Charcoal Text */
+            --light: #f9fafb; /* Soft Off-White Background */
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            margin-left: 20px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--secondary);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #0f172a 100%);
+            color: var(--white);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Segmented Call to Action Buttons */
+        .cta-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            font-size: 18px;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        .btn-teacher {
+            background-color: var(--secondary);
+            color: var(--white);
+        }
+
+        .btn-business {
+            background-color: var(--white);
+            color: var(--primary);
+        }
+
+        /* Main Content Grid */
+        .main-content {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: var(--primary);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(45%, 1fr));
+            gap: 40px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--primary);
+        }
+
+        .card.business {
+            border-top-color: var(--secondary);
+        }
+
+        .card h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .card ul {
+            list-style-type: none;
+            margin-top: 15px;
+        }
+
+        .card li {
+            margin-bottom: 12px;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .card li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+            font-weight: bold;
+        }
+
+        /* Contact & Help Center Footer */
+        footer {
+            background-color: var(--dark);
+            color: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        .footer-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .footer-container h2 {
+            margin-bottom: 15px;
+        }
+
+        .footer-info {
+            margin: 20px 0;
+            font-size: 18px;
+        }
+
+        .footer-info a {
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">Youth Nest</a>
+            <nav>
+                <a href="#teachers">For Teachers</a>
+                <a href="#business">For Small Businesses</a>
+                <a href="#contact">Help Center</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Value Proposition Section -->
+    <section class="hero">
+        <h1>Stack Wealth, Live Free</h1>
+        <p>Demystifying retirement planning. Actionable pathways built uniquely for new educators entering the classroom and small businesses protecting their bottom line.</p>
+        <div class="cta-container">
+            <a href="#teachers" class="btn btn-teacher">I am a New Teacher</a>
+            <a href="#business" class="btn btn-business">I am a Small Business Owner</a>
+        </div>
+    </section>
+
+    <!-- Main Targeted Audience Segments -->
+    <main class="main-content">
+        <h2 class="section-title">How We Help You Build Your Nest</h2>
+        
+        <div class="grid">
+            <!-- Teacher Focused Column -->
+            <div class="card" id="teachers">
+                <h2>For New Teachers</h2>
+                <p>Entering the education workforce is a milestone, but pension structures and supplementary options shouldn't look like code. We help you navigate the foundation early.</p>
+                <ul>
+                    <li><strong>Pension Clarity:</strong> Learn how state pension models work and map out potential retirement income gaps.</li>
+                    <li><strong>Tax Treatment:</strong> Simple explanations breaking down Tax-Now (Traditional) vs. Tax-Later (Roth) vehicles.</li>
+                    <li><strong>Budget Integration:</strong> Strategies to begin investing with small, consistent amounts without straining a first-year salary.</li>
+                    <li><strong>403(b) vs. 457(b):</strong> Side-by-side comparison tables to choose the best voluntary plan on your campus.</li>
+                </ul>
+            </div>
+
+            <!-- Business Focused Column -->
+            <div class="card business" id="business">
+                <h2>For Small Businesses</h2>
+                <p>Attract top talent and shield your corporate revenue without drowning in administrative costs or traditional, heavy 401(k) compliance rules.</p>
+                <ul>
+                    <li><strong>Retention Power:</strong> Compete cleanly with corporate employers by offering flexible institutional retirement access.</li>
+                    <li><strong>Low-Overhead Structures:</strong> Deploy simple alternatives like SEP IRAs or SIMPLE IRAs with minimal paperwork.</li>
+                    <li><strong>Tax Incentives:</strong> Leverage matching structures to lower your business’s taxable liability efficiently.</li>
+                    <li><strong>Streamlined Onboarding:</strong> Implement straightforward workflows that get your full team tracking towards retirement.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <!-- Help Center Contact Block -->
+    <footer id="contact">
+        <div class="footer-container">
+            <h2>Schedule a Visit at Our Help Center</h2>
+            <p>Ready to get clear answers or map out a retirement path? Reach out directly or set up a sit-down session.</p>
+            <div class="footer-info">
+                <p>Email: <a href="mailto:info@youth-nest.com">info@youth-nest.com</a></p>
+                <p>Phone: <a href="tel:9154914786">(915) 491-4786</a></p>
+            </div>
+            <p style="font-size: 12px; opacity: 0.6; margin-top: 20px;">&copy; 2026 Youth Nest. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
